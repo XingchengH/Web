@@ -168,7 +168,11 @@ function Experience() {
           <p className="experience-summary">Frontend-focused work on an internal identity and access management platform: connecting people, applications, and the access they need.</p>
           <div className="experience-list">{experience.map((item, index) => <motion.article className="experience-item" key={item.title} initial={reduced ? { opacity: 0 } : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .12 + index * .08, duration: .35 }}><h3>{item.title}</h3><p>{item.description}</p></motion.article>)}</div>
           <ul className="experience-stack" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>AngularJS</li><li>Zustand</li><li>Java</li><li>Spring Boot</li></ul>
-          <div className="earlier-experience"><h3>Earlier experience</h3><p><strong>Pilot Technologies</strong> · Software Engineer Intern <span>2023</span></p><p><strong>CUNY Tech Prep</strong> · Web Development Fellow <span>2022–2023</span></p><p><strong>Research Foundation of CUNY</strong> · Software Engineer Intern <span>2022</span></p></div>
+          <div className="earlier-experience">
+            <h3>Earlier experience</h3>
+            <p><strong>CUNY Tech Prep</strong> · Web Development Fellow <span>Jul 2022 – Jun 2023</span></p>
+            <p><strong>Research Foundation of CUNY</strong> · Software Engineer Intern <span>Jul 2022 – Aug 2022</span></p>
+          </div>
         </div>
       </div>
     </section>
