@@ -60,17 +60,17 @@ export const experience = [
   {
     title: 'Make access make sense',
     description:
-      'Built a role reconciliation workflow with dependency-aware filtering, asynchronous jobs, and searchable history.',
+      'Shipped a React and TypeScript role reconciliation workflow with dependency-aware filtering, asynchronous jobs, and searchable history for simulating, granting, and revoking role dependencies.',
   },
   {
     title: 'A smoother way to onboard',
     description:
-      'Delivered a multi-step React onboarding wizard inside a legacy AngularJS application, with validation and feature-flagged rollout.',
+      'Delivered a multi-step React onboarding wizard inside a legacy AngularJS application, with dependency-aware validation, review and edit flows, navigation guards, and a feature-flagged rollout.',
   },
   {
     title: 'Clarity in the details',
     description:
-      'Created a configuration comparison interface and bulk CSV workflows, and improved reliability across Safari and Chrome.',
+      'Built a configuration comparison interface with React and Zustand, including a three-column diff and bulk CSV workflows. Improved error handling, access-aware view modes, and Safari reliability.',
   },
 ] as const
 
